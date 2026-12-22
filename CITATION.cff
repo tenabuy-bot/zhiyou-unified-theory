@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this theoretical framework, preprint, or Lean 4 formal verification library, please cite it as below."
+type: software
+title: "Zhiyou Unified Theory (V9.0 Standard Euclidean Edition): Three Minimal Non-Normative Axioms, Evolutionary Compensation, OSNL Universal Semantics, and Lean 4.36.0 Formal Verification"
+version: 9.0.0
+date-released: 2026-12-21
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: Xiong
+    given-names: Wei
+    alias: "熊巍"
+    affiliation: "Independent Researcher, China"
+    orcid: "https://orcid.org/0009-0003-1484-4984"
+keywords:
+  - Zhiyou Unified Theory
+  - Order-Freedom Unified Theory
+  - Thermodynamic Dissipation
+  - Ergodicity Economics
+  - Evolutionary Compensation
+  - Time-Slicing Exploitation
+  - Involution Window
+  - OSNL Universal Semantics
+  - AI Alignment
+  - Lean 4 Formal Verification
+abstract: >-
+  Zhiyou Unified Theory (V9.0 Standard Euclidean Edition) constructs an acyclic
+  deductive framework grounded in 12 non-circular operational definitions (D1-D12,
+  including Agent-Carrier Mutual Exclusion) and 3 minimal non-normative meta-axioms
+  (M1 Dissipation, M2 Bounded-Time Zhiyou Definition in 1 R, M3 Horizon-Bounded
+  Maximization). From M1-M3 and Theorem 1.3 (Ergodic Ruin), Theorem 1.4 derives
+  Big-Set Survival Priority and Bidirectional Compensation as conditional
+  evolutionary attractors with explicit Hume's Guillotine boundary certification.
+  The repository ships bilingual academic preprints (EN/CN), 7 reproducible Python
+  audits, 7 high-DPI analytical figures, and a zero-dependency Lean 4.36.0 formal
+  verification library (ZhiyouStrict v9.0.0: 70 kernel-audited theorems, 57 zero-axiom
+  constructive proofs, 0 sorryAx, 0 custom axioms).
+repository-code: "https://github.com/tenabuy-bot/zhiyou-unified-theory"

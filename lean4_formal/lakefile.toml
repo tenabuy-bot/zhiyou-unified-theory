@@ -1,0 +1,6 @@
+name = "ZhiyouStrict"
+version = "9.0.0"
+defaultTargets = ["ZhiyouStrict"]
+
+[[lean_lib]]
+name = "ZhiyouStrict"

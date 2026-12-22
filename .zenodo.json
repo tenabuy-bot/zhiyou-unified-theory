@@ -1,0 +1,32 @@
+{
+  "title": "Zhiyou Unified Theory (V9.0 Standard Euclidean Edition): From Three Minimal Non-Normative Axioms to Evolutionary Compensation, Bounded Mind, Markets, OSNL Universal Semantics, and Civilizational Dynamics",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-21",
+  "version": "v9.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Xiong, Wei",
+      "affiliation": "Independent Researcher, China",
+      "orcid": "0009-0003-1484-4984"
+    }
+  ],
+  "keywords": [
+    "Zhiyou Unified Theory",
+    "Wei Xiong",
+    "Thermodynamic Dissipation",
+    "Bounded Agency",
+    "Time-Allocation Economics",
+    "Ergodicity Economics",
+    "Evolutionary Compensation",
+    "Involution Window",
+    "Time-Slicing Exploitation",
+    "OSNL Universal Semantics",
+    "AI Alignment",
+    "Lean 4 Formal Verification"
+  ],
+  "description": "Bilingual academic preprint (EN/CN) and zero-dependency Lean 4.36.0 formal verification package for Zhiyou Unified Theory (V9.0 Standard Euclidean Edition; historically also cited as Wei Xiong's Zhiyou Unified Theory, initiated March 15, 2026). Includes 12 non-circular operational definitions (D1-D12), 3 minimal non-normative meta-axioms (M1-M3), Crown Theorem 1.4 (Evolutionary Compensation with explicit Hume's Guillotine boundary witness), 70 kernel-audited Lean 4.36.0 declarations (57 zero-axiom constructive proofs, 0 sorryAx, 0 custom axioms), 7 reproducible Python numerical/DAG audits (including live OSNL V8.1 36-atom / 77-functional-group acyclic graph check), and 7 publication-grade 200 DPI figures."
+}

@@ -1,0 +1,16 @@
+# Lean 4 build artifacts
+lean4_formal/.lake/
+*.olean
+*.ilean
+*.c
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Temporary Office lock files
+~$*.docx
+~$*.xlsx
+.DS_Store
+Thumbs.db
