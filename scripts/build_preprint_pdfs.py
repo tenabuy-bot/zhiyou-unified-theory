@@ -477,7 +477,10 @@ def build_single_preprint(md_path: pathlib.Path, docx_path: pathlib.Path, is_cn:
             if ncols == 4:
                 col_widths = [Inches(0.55), Inches(1.25), Inches(3.20), Inches(1.55)]
             elif ncols == 3:
-                col_widths = [Inches(2.55), Inches(0.85), Inches(3.15)]
+                if "Discipline" in header_cells[0] or "元学科" in header_cells[0]:
+                    col_widths = [Inches(1.40), Inches(2.40), Inches(2.75)]
+                else:
+                    col_widths = [Inches(2.55), Inches(0.85), Inches(3.15)]
             else:
                 w_each = Inches(6.55 / ncols)
                 col_widths = [w_each] * ncols
@@ -497,7 +500,7 @@ def build_single_preprint(md_path: pathlib.Path, docx_path: pathlib.Path, is_cn:
                 p_c.paragraph_format.space_before = Pt(0)
                 p_c.paragraph_format.space_after = Pt(0)
                 p_c.paragraph_format.line_spacing = 1.12
-                if c_idx == 0 or (ncols == 3 and c_idx == 1):
+                if c_idx == 0 or (ncols == 3 and c_idx == 1 and "Discipline" not in header_cells[0] and "元学科" not in header_cells[0]):
                     p_c.alignment = WD_ALIGN_PARAGRAPH.CENTER
                 append_rich_inline(p_c, cell_txt, is_cn, stats, size_pt=8.7, base_bold=True,
                                    base_color=RGBColor(0xFF, 0xFF, 0xFF))
@@ -520,7 +523,7 @@ def build_single_preprint(md_path: pathlib.Path, docx_path: pathlib.Path, is_cn:
                     p_c.paragraph_format.space_before = Pt(0)
                     p_c.paragraph_format.space_after = Pt(0)
                     p_c.paragraph_format.line_spacing = 1.12
-                    if (ncols == 4 and c_idx == 0) or (ncols == 3 and c_idx == 1):
+                    if (ncols == 4 and c_idx == 0) or (ncols == 3 and c_idx == 1 and "Discipline" not in header_cells[0] and "元学科" not in header_cells[0]):
                         p_c.alignment = WD_ALIGN_PARAGRAPH.CENTER
                     append_rich_inline(p_c, val, is_cn, stats, size_pt=8.5, base_bold=is_last_total)
 

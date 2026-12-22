@@ -20,7 +20,7 @@
 
 全书沿严格单向无循环欧几里得链条逐级推演：先由 `M1–M3` 导出开放系统创序非守恒（`定理 1.1`）、虚实转换闭环与四大工程失败模式（`定理 1.2`）及遍历性不破产律（`定理 1.3`，含 Peters 抛硬币非遍历精确有理见证）；再将 `M1–M3` 与 `定理 1.3` 置入长时空开放竞争场，推出全书皇冠定理 **`定理 1.4 · 演化必偿律`**——严格证明大集存续优先与双向越界必偿乃条件必然的演化吸引子，必偿型系统相对不偿型系统满足无界伯努利发散比值 $(1+z_B)^n/(1+z_A)^n \ge 1 + n\frac{z_B-z_A}{1+z_A}\to\infty$；同时专门在 Lean 4 中构造**孤立无反制弱者反例见证**，坦诚标明纯效率筛选的休谟鸿沟边界与**人本延展条款**。后续各卷依次推出可逆/不可逆权利铁壁（`定理 1.5`）、跨代安全最低标准与 AI“高秩无由”永久秩由分离铁律（`定理 1.6`）、有限心智与情绪仪表盘及双区 U 型肌电能耗（`定理 2.1–2.4`）、自愿势差三价恒等式与定位/定价熵减双锚（`定理 3.1`）、带存续折现的无奇点第四代 `W` 函数（`定理 3.2`）、打通 `0→1` 无主蓝海与 `1→N` 不依赖函数形式的**普适内卷背离窗口定理** $T'(n_{pc}) = r(n_{pc}) > 0$（`定理 3.3`）、暴力作为秩序保险丝与时空错位风控（`定理 3.4`）、共识 $O(N^2)\to O(N)$ 扩容与 **OSNL V8.1 万能语义**（36 原子 + 77 官能团 0 环路 DAG，`定理 3.5`）、反时间切片腐败的独立时间权（`定理 4.3`）、反拟人化的跨层级主体动力学（`定理 4.4`）以及非对称衰退终局动力学（`定理 4.5`）。
 
-全书核心代数、偏序与无环图骨架已全部在零外部依赖的 **Lean 4.36.0** 中完成机器验算（**70 条**声明通过 `#print axioms` 审查，**57 条**零经典公理构造性证明，0 `sorryAx`，0 自定义公理），并明确界定机器验算与经验证据的效力边界。文末完整公开 **7 把可证伪探针**、贵州茅台与 A 股 `4,886` 家财报诚实复盘（公开淘汰静态 $V/P$ 单因子选股）、**10 条前沿开放问题**，以及对“排他性数值预言”尚未完成的坦诚自评。
+全书核心代数、偏序与无环图骨架已全部在零外部依赖的 **Lean 4.36.0** 中完成机器验算（**70 条**声明通过 `#print axioms` 审查，**57 条**零经典公理构造性证明，0 `sorryAx`，0 自定义公理），并明确界定机器验算与经验证据的效力边界。正文第三至第五节以跨文明历史大案（约四成中国历史与现代文明里程碑 ＋ 六成世界各国标志性事件）作为经验坐标，并在表 3 中依据“对应原理”将 **10 大基础元学科的 32 项核心公理与经典定理**正式纳入 `M1–M3` 的特例推演与边界补全。文末完整公开 **7 把可证伪探针**、贵州茅台与 A 股 `4,886` 家财报诚实复盘（公开淘汰静态 $V/P$ 单因子选股）、**10 条前沿开放问题**，以及对“排他性数值预言”尚未完成的坦诚自评。
 
 ---
 
@@ -72,19 +72,20 @@
 
 本卷 7 条核心定理严格单向无循环（`1.1 → 1.7`）：
 
-* **定理 1.1 · 创序非守恒律 `[逻辑推论 · M1+M2]`**：无输出且无外部秩移流入必于有限时间 $t_{\text{crash}} \le (R_0 - R_{\min})/D_{\text{floor}}$ 跌穿底线（`t1_finite_time_crash_into_negative_zhiyou`）；开放吸能满足 $Q>D$ 时可净创秩序并由环境排热支付兰道尔熵债 $\Delta S_{\text{env}} \ge k_B \ln 2 \cdot \Delta Z_{\text{net}}$（`t1_open_net_creation_and_landauer_ledger`）。
-* **定理 1.2 · 虚实转换闭环律 `[逻辑推论 + 工程模型 · M1+M2]`**：由虚入实必具正延迟 $\tau_{\text{lag}}>0$ 与延迟失血下界（`t1_latency_bleed_survival_bound`）；停维潜在秩由按几何率衰减并受伯努利反比例上界压制（`z3_unmaintained_latent_decay_upper_bound`）：
+* **定理 1.1 · 创序非守恒律 `[逻辑推论 · M1+M2]`**：无输出且无外部秩移流入必于有限时间 $t_{\text{crash}} \le (R_0 - R_{\min})/D_{\text{floor}}$ 跌穿底线（`t1_finite_time_crash_into_negative_zhiyou`，史鉴如坐吃美洲白银却本土空心化而多次破产的西班牙哈布斯堡王朝、纯靠财政输血难继的明代郑和宝船）；开放吸能满足 $Q>D$ 时可净创秩序并由环境排热支付兰道尔熵债 $\Delta S_{\text{env}} \ge k_B \ln 2 \cdot \Delta Z_{\text{net}}$（`t1_open_net_creation_and_landauer_ledger`，史鉴如袁隆平杂交水稻与哈伯–博施合成氨法共破马尔萨斯上限、都江堰两千二百年岁修不废对照巴比伦/罗马引水渠废弛）。
+* **定理 1.2 · 虚实转换闭环律 `[逻辑推论 + 工程模型 · M1+M2]`**：由虚入实必具正延迟 $\tau_{\text{lag}}>0$ 与延迟失血下界（`t1_latency_bleed_survival_bound`，对照莱特兄弟高频风洞试错与兰利官僚造机坠河）；停维潜在秩由按几何率衰减并受伯努利反比例上界压制（`z3_unmaintained_latent_decay_upper_bound`）：
   $$R_{\text{pot}}(n) = R_{\text{pot},0}(1-\gamma)^n \le \frac{R_{\text{pot},0}}{1 + n\cdot\frac{\gamma}{1-\gamma}} \xrightarrow{\;n\to\infty\;} 0$$
-  区分“不养则衰”与“过养则僵”两种相反失效，并归纳虚转实失败、实转虚失败、虚实错配与闭环断裂四大排障模式。
+  区分“不养则衰”与“过养则僵”（如清代中后期八股僵化对照毕昇与古登堡活字印刷引爆实转虚跃迁），并归纳虚转实失败、实转虚失败、虚实错配与闭环断裂四大排障模式。
 
 <!-- FIG: fig01_dynamics_dimensions_bridge.png | 图 1（Audit 01）：量纲齐次时间平衡、无奇点复利桥、延迟失血下界与伯努利潜能衰减上界 -->
 
-* **定理 1.3 · 不破产律 `[逻辑推论 · M1+M3]`**：在存在吸收态底线 $R_{\min}$ 的重复乘性环境中，任意含固定正破产风险 $q\in(0,1)$ 的策略存活率必然收敛至零（`t1_3_ergodic_ruin_vanishing_survival`）：$P_{\text{surv}}(n) = (1-q)^n \le 1/(1+n\cdot\frac{q}{1-q})\to 0$。与遍历性经济学（Peters 2019）正式对接，Lean 4 精确见证（`t1_3_coin_flip_non_ergodicity_witness`）证明 $+50\%/-40\%$ 抛硬币虽具正算术均值 $21/20 > 1$，但两轮几何乘积 $9/10 < 1$ 致个体轨迹单调归零——故长视界优化遵循词典序：**存续先于期望**。
+* **定理 1.3 · 不破产律 `[逻辑推论 · M1+M3]`**：在存在吸收态底线 $R_{\min}$ 的重复乘性环境中，任意含固定正破产风险 $q\in(0,1)$ 的策略存活率必然收敛至零（`t1_3_ergodic_ruin_vanishing_survival`）：$P_{\text{surv}}(n) = (1-q)^n \le 1/(1+n\cdot\frac{q}{1-q})\to 0$。与遍历性经济学（Peters 2019）正式对接，Lean 4 精确见证（`t1_3_coin_flip_non_ergodicity_witness`）证明 $+50\%/-40\%$ 抛硬币虽具正算术均值 $21/20 > 1$，但两轮几何乘积 $9/10 < 1$ 致个体轨迹单调归零（史鉴如 1998 年 LTCM 高杠杆崩盘与巴林银行爆仓）——故长视界优化遵循词典序：**存续先于期望**。
 * **定理 1.4 · 演化必偿律（全书皇冠定理） `[条件必然定理 · M1–M3 + 1.3 + 开放竞争]`**：
   1. **大集存续优先（`t1_4_mothership_destruction_self_elimination`）**：对时空真包含链 $L\subset U$（`e1` 证毕 9 级偏序无环传递），$0 \le R_L \le R_U$，毁母体即触发 $R_U=0 \implies R_L=0$，按定理 1.3 自我剪枝出局；
   2. **双向越界必偿（`t1_4_evolutionary_compensation_dominance`）**：开放竞争中，不偿型系统 $U_A$ 无偿侵犯下级必然激起内部同样服从 `M3` 的主体发生**逃离、怠工、监控耗散飙升与底线颠覆**（对称地，下级无偿排污/搭便车同样掏空母体），致 $Q_A < Q_B$ 且 $D_B < D_A$。在 $1+z_A>0$ 下，Lean 4 严格证明对一切步长 $n$ 满足严格复利压制与**无界伯努利发散下界**：
      $$z_A < z_B, \qquad (1+z_A)^{n+1} < (1+z_B)^{n+1}, \qquad \frac{(1+z_B)^n}{(1+z_A)^n} \ge 1 + n\cdot\frac{z_B - z_A}{1 + z_A} \xrightarrow{\;n\to\infty\;} \infty$$
-  3. **休谟鸿沟诚实边界见证（`t1_4_isolated_powerless_boundary_witness`）**：若掠夺对象彻底孤立、零逃离、零反制且零声誉外溢，纯效率筛选反而导出 $z_{\text{掠夺}} = z_{\text{必偿}} + \text{loot} > z_{\text{必偿}}$。故对极度孤立无反制弱者的保护不靠热力学硬推，而是显式依托人类文明主动认领的**人本延展条款**。
+     东西方世纪级实证互映：1688 年英国光荣革命锁死王权违约后信用反超西班牙与波旁法国（North & Weingast 1989）、1978 年中国家庭联产承包责任制释放亿万生产剩余，以及罗马帝国后期包税掠夺致行省农民弃地逃亡。
+  3. **休谟鸿沟诚实边界见证（`t1_4_isolated_powerless_boundary_witness`）**：若掠夺对象彻底孤立、零逃离、零反制且零声誉外溢（惨痛史鉴如大西洋三角奴隶贸易与孤立族群浩劫），纯效率筛选反而导出 $z_{\text{掠夺}} = z_{\text{必偿}} + \text{loot} > z_{\text{必偿}}$。故对极度孤立无反制弱者的保护不靠热力学硬推，而是显式依托人类文明主动认领的**人本延展条款**。
 
 <!-- FIG: fig07_euclidean_root_deductive_tree.png | 图 2（Audit 07）：V9.0 三公理与演化必偿律逐级推演树：9 级包含偏序、不可逆生命铁壁、视界统合与分层目标权 -->
 
@@ -128,6 +129,22 @@
 
 <!-- FIG: fig06_civilization_five_dimensions.png | 图 7（Audit 06）：五大文明动力学定理：共识平方压线性、护底防极化、历史锁死相变、跨代底线护航与秩序自由内点最优 -->
 
+### 5.2 十大基础元学科 32 项核心公理与经典定理的秩由形式收编（表 3）
+依物理学“对应原理”，本文严守不越界替代实验科学工艺的四条红线（见 7.2 节），同时通过表 3 系统展示 **10 大基础元学科的 32 项经典核心假设与镇宅定理**如何在不同约束边界下收敛为 `M1–M3` 与 `定理 1.1–4.6` 的精确特例或结构投影（全篇经验案例按约四成中国文明大案〔都江堰、秦书同文、汉武帝推恩令、北宋交子、晚清厘金时间切片寻租、明末崇祯财政锁死、中国改革开放基建之骨×市场之肉〕＋六成世界大案〔光荣革命、VOC、19 世纪美国铁路、纽芬兰渔场、苏联计委 2,400 万种商品算力过载、2008 次贷危机、西罗马崩溃、波音 737 MAX〕锚定）：
+
+| 基础元学科 | 正式纳入的学科核心假设与经典定理 | 秩由统一理论中的精确落位与边界补全 |
+| :--- | :--- | :--- |
+| **1. 热力学与信息物理** | 热力学第二定律、普利高津耗散结构、薛定谔负熵论、兰道尔下限（$k_B T\ln 2$）、沙川–上田反馈不等式、香农熵 | 构成 `M1` 与 `定理 1.1` 物理底座；`M2/D6` 补齐物理熵缺少的主体目标方向性与活/死秩序区分 |
+| **2. 演化生物学** | 达尔文自然选择、汉密尔顿亲缘选择（$rB>C$）、特里弗斯互惠利他、梅纳德·史密斯 ESS、多层次选择 | 统收于 `定理 1.3–1.4`：不同嵌套层级下的“护母体 + 双向必偿演化吸引子” |
+| **3. 决策论与遍历性经济学** | vNM 期望效用公理、凯利判据、彼得斯时间平均≠系综平均、卡尼曼前景理论（损失厌恶） | `定理 1.3` 揭示 vNM 忽视吸收态底线的致命盲区，将损失厌恶与凯利判据还原为有限底线下的生存理性必然 |
+| **4. 微观与宏观经济学** | 斯密看不见的手、边际效用递减、贝克尔时间分配、科斯交易成本、阿罗–德布鲁总剩余、庇古外部性、戈登公地过度捕捞、熊彼特/柯兹纳创新 | `M2` 在 $d=0$ 精确退化兼容 Becker (1965)；`定理 3.1/3.3/4.3` 统一总剩余、`0→1` 蓝海、`1→N` 普适内卷越峰与庇古–道尔顿护底 |
+| **5. 博弈论与机制设计** | 纳什均衡、无名氏定理（未来阴影）、阿克洛夫柠檬市场、赫维茨激励相容、阿罗不可能定理、信息瀑布 | `M3 + 定理 1.4/2.1/3.3` 从视界宽窄与必偿导出合作与激励相容；`定理 1.5` 词典序消除投票循环 |
+| **6. 心理学与认知科学** | 马斯洛需求层次、自我决定理论（SDT）、塞利格曼习得性无助、西蒙有限理性、米勒带宽极限、弗里斯顿自由能校准、贝洛克显性监控、心流 | `M1` 有限带宽 + `定理 2.2–2.3` 统一主体缺位、四类情绪仪表盘、未校准扩项陷阱、二次过载与 U 型肌电能耗 |
+| **7. 政治哲学与法理学** | 休谟鸿沟、康德“人是目的”、霍布斯/洛克社会契约、罗尔斯差异原则、哈耶克分散知识论、韦伯暴力垄断、诺斯/阿西莫格鲁制度论、波斯纳卡尔多–希克斯补偿、古德哈特定律 | `D1` 主体载体互斥对接康德；`M1–M3→1.4` + 人本延展正面直面休谟鸿沟；`1.5` 补齐不可逆生命铁壁；`4.3–4.4` 统合哈耶克、庇古、罗尔斯与时间权正义 |
+| **8. 社会学与文化人类学** | 邓巴数（~150）、涂尔干社会失范、米歇尔斯寡头铁律、帕金森定律、托马塞洛文化棘轮、赫拉利想象秩序 | `定理 3.5` 严证 $O(N^2)\to O(N)$ 破邓巴数公式；`4.2/4.4` 刻画虚拟宇宙文化棘轮与跨层级官僚异化 |
+| **9. 历史动力学（大历史）** | 泰恩特复杂度崩溃、伊本·赫勒敦王朝周期、图尔钦精英过剩、奥尔森分利集团僵化、卡尔达肖夫等级 | `定理 4.5–4.6` 统一过养僵化、转换势垒与非对称衰退断崖；以 $M_0\to M_k\to E$ 揭示有效知识总开关 |
+| **10. 控制论、AI 对齐与形式语义** | 维纳负反馈、阿什比必要多样性、奥莫亨德罗基本驱动、博斯特罗姆正交性与工具性趋同、蒙塔古形式语义/CNL | `定理 1.6` 导出高秩无由与永久秩由分离；`定理 3.5` 落地 36 原子 / 77 无环官能团 OSNL V8.1 合同语义 |
+
 ---
 
 ## 六、Lean 4.36.0 形式化验证总目（70 条内核审查）与诚实效力边界
@@ -164,24 +181,32 @@
 4. Beilock, S. L., & Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? *Journal of Experimental Psychology: General*, 130(4), 701–725.
 5. Bikhchandani, S., Hirshleifer, D., & Welch, I. (1992). A theory of fads, fashion, custom, and cultural change as informational cascades. *Journal of Political Economy*, 100(5), 992–1026.
 6. Bostrom, N. (2014). *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press.
-7. Dal Bó, P. (2005). Cooperation under the shadow of the future: Experimental evidence from infinitely repeated games. *American Economic Review*, 95(5), 1591–1604.
-8. George, H. (1879). *Progress and Poverty*. D. Appleton and Company.
-9. Goodhart, C. A. E. (1975). Problems of monetary management: The U.K. experience. *Papers in Monetary Economics*, Reserve Bank of Australia.
-10. Gordon, H. S. (1954). The economic theory of a common-property resource: The fishery. *Journal of Political Economy*, 62(2), 124–142.
-11. Hayek, F. A. (1945). The use of knowledge in society. *American Economic Review*, 35(4), 519–530.
-12. Hume, D. (1739). *A Treatise of Human Nature*. John Noon.
-13. Kant, I. (1785). *Groundwork of the Metaphysics of Morals*.
-14. Koopmans, T. C. (1960). Stationary ordinal utility and impatience. *Econometrica*, 28(2), 287–309.
-15. Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5(3), 183–191.
-16. North, D. C. (1990). *Institutions, Institutional Change and Economic Performance*. Cambridge University Press.
-17. Olson, M. (1965). *The Logic of Collective Action*. Harvard University Press.
-18. Olson, M. (1982). *The Rise and Decline of Nations*. Yale University Press.
-19. Omohundro, S. M. (2008). The basic AI drives. *Artificial General Intelligence 2008*, IOS Press, 483–492.
-20. Peters, O. (2019). The ergodicity problem in economics. *Nature Physics*, 15(12), 1216–1221.
-21. Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan.
-22. Posner, E. A., & Weyl, E. G. (2018). *Radical Markets: Uprooting Capitalism and Democracy for a Just Society*. Princeton University Press.
-23. Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78.
-24. Sagawa, T., & Ueda, M. (2010). Generalized Jarzynski equality under nonequilibrium feedback control. *Physical Review Letters*, 104(9), 090602.
-25. Seligman, M. E. P., & Maier, S. F. (1967). Failure to escape traumatic shock. *Journal of Experimental Psychology*, 74(1), 1–9.
-26. Tainter, J. A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
-27. Tomasello, M. (1999). *The Cultural Origins of Human Cognition*. Harvard University Press.
+7. Coase, R. H. (1937). The nature of the firm. *Economica*, 4(16), 386–405.
+8. Dal Bó, P. (2005). Cooperation under the shadow of the future: Experimental evidence from infinitely repeated games. *American Economic Review*, 95(5), 1591–1604.
+9. Friston, K. (2010). The free-energy principle: A unified brain theory? *Nature Reviews Neuroscience*, 11(2), 127–138.
+10. George, H. (1879). *Progress and Poverty*. D. Appleton and Company.
+11. Goodhart, C. A. E. (1975). Problems of monetary management: The U.K. experience. *Papers in Monetary Economics*, Reserve Bank of Australia.
+12. Gordon, H. S. (1954). The economic theory of a common-property resource: The fishery. *Journal of Political Economy*, 62(2), 124–142.
+13. Hamilton, W. D. (1964). The genetical evolution of social behaviour. *Journal of Theoretical Biology*, 7(1), 1–16.
+14. Hayek, F. A. (1945). The use of knowledge in society. *American Economic Review*, 35(4), 519–530.
+15. Hume, D. (1739). *A Treatise of Human Nature*. John Noon.
+16. Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, 47(2), 263–291.
+17. Kant, I. (1785). *Groundwork of the Metaphysics of Morals*.
+18. Koopmans, T. C. (1960). Stationary ordinal utility and impatience. *Econometrica*, 28(2), 287–309.
+19. Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5(3), 183–191.
+20. North, D. C. (1990). *Institutions, Institutional Change and Economic Performance*. Cambridge University Press.
+21. North, D. C., & Weingast, B. R. (1989). Constitutions and commitment: The evolution of institutions governing public choice in seventeenth-century England. *Journal of Economic History*, 49(4), 803–832.
+22. Olson, M. (1965). *The Logic of Collective Action*. Harvard University Press.
+23. Olson, M. (1982). *The Rise and Decline of Nations*. Yale University Press.
+24. Omohundro, S. M. (2008). The basic AI drives. *Artificial General Intelligence 2008*, IOS Press, 483–492.
+25. Peters, O. (2019). The ergodicity problem in economics. *Nature Physics*, 15(12), 1216–1221.
+26. Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan.
+27. Posner, E. A., & Weyl, E. G. (2018). *Radical Markets: Uprooting Capitalism and Democracy for a Just Society*. Princeton University Press.
+28. Rawls, J. (1971). *A Theory of Justice*. Harvard University Press.
+29. Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78.
+30. Sagawa, T., & Ueda, M. (2010). Generalized Jarzynski equality under nonequilibrium feedback control. *Physical Review Letters*, 104(9), 090602.
+31. Seligman, M. E. P., & Maier, S. F. (1967). Failure to escape traumatic shock. *Journal of Experimental Psychology*, 74(1), 1–9.
+32. Simon, H. A. (1955). A behavioral model of rational choice. *Quarterly Journal of Economics*, 69(1), 99–118.
+33. Tainter, J. A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
+34. Tomasello, M. (1999). *The Cultural Origins of Human Cognition*. Harvard University Press.
+35. Turchin, P. (2003). *Historical Dynamics: Why States Rise and Fall*. Princeton University Press.

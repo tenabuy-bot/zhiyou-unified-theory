@@ -9,7 +9,7 @@
 [![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24454854-blue.svg)](.zenodo.json)
 
 * **Author / 著者**: **Wei Xiong (熊巍)**, Independent Researcher, China
-* **ORCID**: `https://orcid.org/0009-0003-1484-4984`
+* **ORCID**: `https://orcid.org/0009-0003-1484-4984` **
 * **Origin Attribution**: Original framework initiated March 15, 2026 (historically also cited as *Wei Xiong's Zhiyou Unified Theory* / 熊巍秩由统一理论)
 * **Series Context**: Book 3 of the *Wei Xiong Thought System Trilogy* (bidirectionally insulated via falsification firewall)
 
@@ -28,7 +28,9 @@
    * Explicitly proves in Lean 4 (`t1_4_isolated_powerless_boundary_witness`) that isolated powerless beings lie outside pure efficiency selection, requiring an explicit **Human-Empathy Extension** (`is ⊬ ought`).
 3. **Model-Free Universal Involution Window, Time Rights & OSNL V8.1**:
    * Proves $T'(n_{pc}) = r(n_{pc}) > 0$ independent of functional form; proves strictly positive real loss from involuntary time-slicing exploitation (`Theorem 4.3`); verifies **OSNL V8.1** (`36` atoms incl. `6 ★虚`, `77` acyclic functional groups, `0` cycles, max depth `4`).
-4. **Zero-Dependency Lean 4.36.0 Formalization (`70` Kernel-Audited Declarations)**:
+4. **Cross-Civilizational Anchoring & 10-Discipline Formal Unification (Table 3)**:
+   * Empirically grounded across ~40% Chinese historical/modern landmarks (Dujiangyan, Qin standardization, Han Wudi's *Tuī'ēnlìng*, Northern Song *Jiaozi*, Late Qing *Lijin* time-slicing, 1978 Reform & Opening) and ~60% global civilizational milestones (1688 Glorious Revolution, VOC, LTCM, Soviet Gosplan overload, 2008 CDO crisis, Western Roman collapse, Boeing 737 MAX), formally mapping **32 core axioms and landmark theorems across 10 foundational disciplines** onto special cases and boundary completions of `M1–M3` via the Correspondence Principle.
+5. **Zero-Dependency Lean 4.36.0 Formalization (`70` Kernel-Audited Declarations)**:
    * **70/70** `#print axioms`-audited declarations (**57/70** zero-axiom constructive proofs, **0 `sorryAx`**, **0 custom axioms**, zero external libraries—no Mathlib download required).
    * **Honest Verification Scope**: Lean 4 certifies deductive validity given stated algebraic/order premises; empirical assumptions rest on external data and the seven falsifiable probes in Section 7 of the preprint.
 
