@@ -3,7 +3,7 @@
 **秩由统一理论（V9.0 标准欧几里得学术定本）— Academic Preprint & Zero-Dependency Lean 4.36.0 Formal Verification**
 
 [![Lean 4 Verification](https://github.com/tenabuy-bot/zhiyou-unified-theory/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/tenabuy-bot/zhiyou-unified-theory/actions/workflows/lean_ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24454854.svg)](https://doi.org/10.5281/zenodo.24454854)
+[![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24454854-blue.svg)](https://doi.org/10.5281/zenodo.24454854)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1484--4984-A6CE39.svg)](https://orcid.org/0009-0003-1484-4984)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0%20Zero--Dep-blue.svg)](lean4_formal/)
 [![Verified Theorems](https://img.shields.io/badge/Audited%20Declarations-70%20(0%20sorry)-brightgreen.svg)](VERIFICATION_REPORT_v9.0.txt)
