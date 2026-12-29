@@ -1,0 +1,58 @@
+name: Lean 4 Formal Verification (70/70 Axiom Audit)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  release:
+    types: [ published ]
+  workflow_dispatch:
+
+jobs:
+  verify-lean4:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lean4_formal
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean 4 toolchain (v4.36.0)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Clean build all zero-dependency Lean 4 modules
+        run: |
+          lake clean
+          lake build
+
+      - name: Run 70-declaration #print axioms kernel audit
+        run: |
+          lake env lean ZhiyouStrict.lean | tee axiom_audit_ci.log
+          python3 - <<'PY'
+          import re, sys
+          txt = open("axiom_audit_ci.log", encoding="utf-8").read()
+          entries = re.findall(
+              r"'(ZhiyouStrict\.[^']+)' (depends on axioms: \[[^\]]+\]|does not depend on any axioms)",
+              txt, re.S
+          )
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          bad = []
+          zero_ax = 0
+          for name, dep in entries:
+              if "sorryAx" in dep:
+                  bad.append((name, dep))
+              elif "does not depend on any axioms" in dep:
+                  zero_ax += 1
+              elif "depends on axioms:" in dep:
+                  axs = [a.strip() for a in re.search(r"\[([^\]]+)\]", dep).group(1).split(",")]
+                  if any(a not in allowed for a in axs):
+                      bad.append((name, dep))
+          print(f"CI Audited Declarations: {len(entries)} / 70 (zero-axiom constructive: {zero_ax})")
+          if len(entries) < 70 or bad:
+              print("AUDIT FAILED:", bad)
+              sys.exit(1)
+          print(f"CI AUDIT PASSED: {len(entries)} declarations verified, {zero_ax} zero-axiom constructive, 0 sorryAx, 0 custom axioms.")
+          PY

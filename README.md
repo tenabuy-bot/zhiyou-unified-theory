@@ -1,15 +1,17 @@
 # Zhiyou Unified Theory (V9.0 Standard Euclidean Edition)
 
-**秩由统一理论（V9.0 标准欧几里得学术定本）— Official Academic Preprint & Lean 4.36.0 Formal Verification Release**
+**秩由统一理论（V9.0 标准欧几里得学术定本）— Academic Preprint & Zero-Dependency Lean 4.36.0 Formal Verification**
 
+[![Lean 4 Verification](https://github.com/tenabuy-bot/zhiyou-unified-theory/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/tenabuy-bot/zhiyou-unified-theory/actions/workflows/lean_ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24454854.svg)](https://doi.org/10.5281/zenodo.24454854)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1484--4984-A6CE39.svg)](https://orcid.org/0009-0003-1484-4984)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0%20Zero--Dep-blue.svg)](lean4_formal/)
-[![Verified Theorems](https://img.shields.io/badge/Verified%20Theorems-70%20(0%20sorry)-brightgreen.svg)](VERIFICATION_REPORT_v9.0.txt)
-[![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-[![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-yellow.svg)](LICENSE)
-[![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24454854-blue.svg)](.zenodo.json)
+[![Verified Theorems](https://img.shields.io/badge/Audited%20Declarations-70%20(0%20sorry)-brightgreen.svg)](VERIFICATION_REPORT_v9.0.txt)
+[![License: CC BY 4.0 / MIT](https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-lightgrey.svg)](LICENSE)
 
 * **Author / 著者**: **Wei Xiong (熊巍)**, Independent Researcher, China
-* **ORCID**: `https://orcid.org/0009-0003-1484-4984` **
+* **ORCID**: [https://orcid.org/0009-0003-1484-4984](https://orcid.org/0009-0003-1484-4984)
+* **Zenodo Concept DOI (always resolves to latest version)**: [10.5281/zenodo.24454854](https://doi.org/10.5281/zenodo.24454854) (v9.0.1 EN: `10.5281/zenodo.25513854` · CN: `10.5281/zenodo.25513931`)
 * **Origin Attribution**: Original framework initiated March 15, 2026 (historically also cited as *Wei Xiong's Zhiyou Unified Theory* / 熊巍秩由统一理论)
 * **Series Context**: Book 3 of the *Wei Xiong Thought System Trilogy* (bidirectionally insulated via falsification firewall)
 
