@@ -429,4 +429,85 @@ theorem d1_agent_carrier_mutual_exclusion_disjoint {Entity : Type u}
   intro ⟨hA, hM⟩
   exact T.mutual_exclusion e hA hM
 
+-- =====================================================================
+-- 6. Theorem 3.4 Corollary: Causal Residual Absorption & Control-Claim Closure
+-- =====================================================================
+
+/-- Net systemic / closed-loop Zhiyou surplus when positive residual `g` and negative residual `L`
+are united under a single bidirectional control-and-claim boundary. -/
+def closedLoopResidualSurplus {F : Type u} [LinearOrderedField F] (g L : F) : F :=
+  g - L
+
+/-- Expected net Zhiyou surplus of a floor-capped, reuse-amplified real-exposure loop
+converting uncertain causal residuals into deterministic positive surplus. -/
+def convexResidualConversion {F : Type u} [LinearOrderedField F]
+    (p_win kappa e_pos q_loss B_safe D_trial : F) : F :=
+  p_win * (kappa * e_pos) - q_loss * B_safe - D_trial
+
+/-- **Theorem 3.4a (Residual Control–Claim Separation Moral Hazard vs Closed-Loop Internalization)**:
+Under path-information incompleteness (non-zero causal residual), if an agent holds residual
+control (`由` on action paths) and privatizes positive residual `g > 0` while externalizing
+negative residual `L > g` onto counterparties or the public pool:
+  1. Separated private payoff is strictly positive (`0 < g`), attracting narrow-horizon `M3` arbitrage;
+  2. Systemic net Zhiyou change is strictly negative (`closedLoopResidualSurplus g L < 0`);
+  3. Uniting residual control with residual claim/liability (`closedLoopResidualSurplus g L`)
+     makes the controller's payoff strictly negative and strictly below the separated payoff
+     (`closedLoopResidualSurplus g L < g`), deterring value-destroying residual shifting
+     (unifying Knightian uncertainty and Grossman–Hart–Moore incomplete-contract closure). -/
+theorem t3_4_residual_control_claim_separation_moral_hazard {F : Type u} [LinearOrderedField F]
+    (g L : F) (hg : 0 < g) (hL : g < L) :
+    (0 : F) < g ∧
+    closedLoopResidualSurplus g L < 0 ∧
+    closedLoopResidualSurplus g L < g := by
+  unfold closedLoopResidualSurplus
+  have hneg : g - L < 0 := sub_lt_zero.2 hL
+  have hlt : g - L < g := lt_trans hneg hg
+  exact ⟨hg, hneg, hlt⟩
+
+/-- **Theorem 3.4b (Convex Causal-Residual Conversion vs Uncapped Negative-Residual Ruin)**:
+Formalizes the operational law of turning uncertainty into positive net Zhiyou surplus
+while distinguishing capped active residual absorption from uncapped ruin ("hole"):
+  1. **Survival Floor Gate (Theorem 1.3)**: Capping single-trial downside loss at
+     `B_safe < R_0 - R_min` guarantees strict post-loss survival `R_min < R_0 - B_safe`;
+  2. **Path-Reuse Convexity (Theorem 3.2)**: Reuse factor `1 ≤ kappa` amplifies positive
+     residual capture `p_win * e_pos ≤ p_win * (kappa * e_pos)`;
+  3. **Positive Net Surplus Conversion**: Whenever calibrated judgment & reuse upside
+     exceed capped loss plus real-exposure friction (`q_loss * B_safe + D_trial < p_win * (kappa * e_pos)`),
+     expected closed-loop surplus is strictly positive (`0 < convexResidualConversion ...`);
+  4. **Uncapped Negative-Residual Ruin**: Conversely, absorbing an uncapped negative residual
+     `R_0 - R_min ≤ L_uncapped` breaches the survival floor (`R_0 - L_uncapped ≤ R_min`). -/
+theorem t3_4_causal_residual_convex_conversion_positive_surplus {F : Type u} [LinearOrderedField F]
+    (R_0 R_min B_safe L_uncapped p_win kappa e_pos q_loss D_trial : F)
+    (hcap : B_safe < R_0 - R_min)
+    (hp : 0 < p_win) (he : 0 < e_pos) (hkappa : 1 ≤ kappa)
+    (hedge : q_loss * B_safe + D_trial < p_win * (kappa * e_pos))
+    (hruin : R_0 - R_min ≤ L_uncapped) :
+    R_min < R_0 - B_safe ∧
+    p_win * e_pos ≤ p_win * (kappa * e_pos) ∧
+    0 < convexResidualConversion p_win kappa e_pos q_loss B_safe D_trial ∧
+    R_0 - L_uncapped ≤ R_min := by
+  have hsurv : R_min < R_0 - B_safe := by
+    apply sub_pos.1
+    rw [sub_sub, add_comm B_safe R_min, ← sub_sub]
+    exact sub_pos.2 hcap
+  have hamp : p_win * e_pos ≤ p_win * (kappa * e_pos) := by
+    have hke : e_pos ≤ kappa * e_pos := by
+      have h1 := mul_le_mul_of_nonneg_right hkappa (le_of_lt he)
+      rw [one_mul'] at h1
+      exact h1
+    exact mul_le_mul_of_nonneg_left hke (le_of_lt hp)
+  have hpos : 0 < convexResidualConversion p_win kappa e_pos q_loss B_safe D_trial := by
+    unfold convexResidualConversion
+    rw [sub_sub]
+    exact sub_pos.2 hedge
+  have hhole : R_0 - L_uncapped ≤ R_min := by
+    have h1 := add_le_add_right hruin R_min
+    rw [sub_add_cancel] at h1
+    have h2 := add_le_add_right h1 (-L_uncapped)
+    have hrhs : (L_uncapped + R_min) + -L_uncapped = R_min := by
+      rw [add_comm L_uncapped R_min, add_assoc, add_right_neg, add_zero]
+    rw [← sub_eq_add_neg, hrhs] at h2
+    exact h2
+  exact ⟨hsurv, hamp, hpos, hhole⟩
+
 end ZhiyouStrict.Evolutionary

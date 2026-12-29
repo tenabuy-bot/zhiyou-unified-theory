@@ -330,7 +330,7 @@ def run_audit():
     ax = axes[1, 1]
     metrics_clean = ["Lean 4\nTheorems", "Formal Boundary\nWitnesses", "Python Audit\nModules", "Publication\nVerdict Figs", "Public\nProbes"]
     v7_cnt = [21, 0, 0, 0, 0]
-    v9_cnt = [70, 9, 7, 7, 7]
+    v9_cnt = [80, 10, 7, 7, 7]
     xm = np.arange(len(metrics_clean))
     bw = 0.35
     ax.bar(xm - bw / 2, v7_cnt, bw, color="#bdbdbd", label="Old Book 3 (v7.0)")
@@ -341,7 +341,7 @@ def run_audit():
     ax.set_xticks(xm)
     ax.set_xticklabels(metrics_clean, fontsize=8.2)
     ax.set_ylabel("Verified Count")
-    ax.set_ylim(0, 82)
+    ax.set_ylim(0, 92)
     ax.set_title("(d) Book 3 Scientific Verification Upgrade (v7.0 -> v9.0)", fontsize=10.1, fontweight="bold")
     ax.legend(frameon=True, fontsize=8.1, loc="upper right")
     ax.grid(axis="y", alpha=0.28)

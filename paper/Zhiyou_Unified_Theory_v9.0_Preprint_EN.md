@@ -2,14 +2,14 @@
 
 **Author**: Wei Xiong (熊巍)  
 **Affiliation**: Independent Researcher, China  
-**ORCID**: `https://orcid.org/0009-0003-1484-4984` **  
-**Version**: v9.0.0 (Standard Euclidean Academic Preprint & Formal Verification Release)  
+**ORCID**: [https://orcid.org/0009-0003-1484-4984](https://orcid.org/0009-0003-1484-4984)  
+**Version**: v9.0.2 (Standard Euclidean Academic Preprint & Formal Verification Release)  
 **Date**: December 2026  
 **Series Context**: Book 3 of the *Wei Xiong Thought System Trilogy* (independent deductive core; bidirectionally insulated from Books 1–2)  
 **Origin Attribution**: Original framework initiated March 15, 2026 (historically also cited as *Wei Xiong's Zhiyou Unified Theory*)  
-**Code & Formal Proofs**: Zero-dependency **Lean 4.36.0** library `ZhiyouStrict` (**70** `#print axioms`-audited declarations, **0 `sorryAx`**, **0 custom axioms**) + **7** reproducible Python audits + **7** high-resolution analytical figures  
+**Code & Formal Proofs**: Zero-dependency **Lean 4.36.0** library `ZhiyouStrict` (**80** `#print axioms`-audited declarations, **67** pure zero-axiom constructive proofs, **0 `sorryAx`**, **0 custom axioms**) + **7** reproducible Python audits + **7** high-resolution analytical figures  
 **License**: Manuscript & Figures under **CC BY 4.0**; Lean 4 & Python verification code under **MIT License**  
-**Keywords**: Bounded Agency; Thermodynamic Dissipation; Time-Allocation Economics; Ergodicity Economics; Evolutionary Compensation; Hume's Guillotine; Involution Window; Time-Slicing Exploitation; Controlled Natural Language (OSNL); AI Alignment; Formal Verification (Lean 4)
+**Keywords**: Bounded Agency; Thermodynamic Dissipation; Time-Allocation Economics; Ergodicity Economics; Evolutionary Compensation; Hume's Guillotine; Causal Residual & Incomplete Contracts; Involution Window; Time-Slicing Exploitation; Controlled Natural Language (OSNL); AI Alignment; Formal Verification (Lean 4)
 
 ---
 
@@ -17,9 +17,9 @@
 
 Cross-disciplinary frameworks linking physics, psychology, economics, institutional design, and artificial intelligence frequently suffer from four structural failures: domain-by-domain axiom proliferation, smuggling moral conclusions into foundational premises (violating Hume's Guillotine), dimensional inconsistency across heterogeneous quantities, and lack of machine-checkable deductive hygiene. This preprint presents the **V9.0 Standard Euclidean Edition** of *Zhiyou Unified Theory* (*Order–Freedom Unified Theory*). Grounded in the thermodynamic observation of local effective negentropy yet avoiding the naturalistic fallacy of equating physical entropy (`J/K`) with moral value, the framework establishes twelve non-circular operational definitions (`D1–D12`, anchored by an **Agent–Carrier Mutual Exclusion** rule prohibiting the reduction of autonomous agents to passive material carriers) and **only three non-normative meta-axioms**: `M1` (**Dissipation**, a physical postulate of finite clock-time budgets and strictly positive baseline dissipation), `M2` (**Zhiyou Definition**, defining realized order–freedom as a dimensionally homogeneous `[Time]` stock measured in standard effective hours `1 R` under three-part operative agency closure), and `M3` (**Horizon-Bounded Maximization**, a falsifiable behavioral tendency postulate compatible with repeated-game shadow-of-the-future experiments).
 
-From `M1–M3` alone, an acyclic deductive chain derives non-conservation of open-system order (`Theorem 1.1`), virtual–real conversion closure and four engineering failure modes (`Theorem 1.2`), and non-ergodic ruin / survival priority (`Theorem 1.3`). Combining `M1–M3` and `Theorem 1.3` in long-horizon open competition yields our crown result, **Theorem 1.4 (Evolutionary Compensation)**: big-set survival priority and bidirectional compensation emerge as conditional evolutionary attractors with unbounded Bernoulli ratio divergence $(1+z_B)^n/(1+z_A)^n \ge 1 + n\frac{z_B-z_A}{1+z_A}$, while an explicit boundary proof certifies that isolated powerless beings lie outside pure efficiency selection and therefore require an explicit **Human-Empathy Extension**. Subsequent tiers derive the reversible/irreversible rights barrier (`Theorem 1.5`), intergenerational safe minimum standards and AI "high-order / zero-agency" separation (`Theorem 1.6`), bounded-mind emotion dashboards and dual-regime motor costs (`Theorems 2.1–2.4`), voluntary potential difference (`Theorem 3.1`), non-singular survival-adjusted compound evaluation (`Theorem 3.2`), two-stage competition uniting `0→1` unowned opportunities with a model-free **Universal Involution Divergence Window** $T'(n_{pc}) = r(n_{pc}) > 0$ (`Theorem 3.3`), commercial spatiotemporal mismatch and violence-as-fuse governance (`Theorem 3.4`), consensus scaling $O(N^2)\to O(N)$ and **OSNL V8.1** (36-atom, 77-functional-group acyclic DAG semantics, `Theorem 3.5`), independent time rights against time-slicing corruption (`Theorem 4.3`), multi-level non-anthropomorphic agency (`Theorem 4.4`), and asymmetric decline/endgame dynamics (`Theorem 4.5`).
+From `M1–M3` alone, an acyclic deductive chain derives non-conservation of open-system order (`Theorem 1.1`), virtual–real conversion closure and four engineering failure modes (`Theorem 1.2`), and non-ergodic ruin / survival priority (`Theorem 1.3`). Combining `M1–M3` and `Theorem 1.3` in long-horizon open competition yields our crown result, **Theorem 1.4 (Evolutionary Compensation)**: big-set survival priority and bidirectional compensation emerge as conditional evolutionary attractors with unbounded Bernoulli ratio divergence $(1+z_B)^n/(1+z_A)^n \ge 1 + n\frac{z_B-z_A}{1+z_A}$, while an explicit boundary proof certifies that isolated powerless beings lie outside pure efficiency selection and therefore require an explicit **Human-Empathy Extension**. Subsequent tiers derive the reversible/irreversible rights barrier (`Theorem 1.5`), intergenerational safe minimum standards and AI "high-order / zero-agency" separation (`Theorem 1.6`), bounded-mind emotion dashboards and dual-regime motor costs (`Theorems 2.1–2.4`), voluntary potential difference (`Theorem 3.1`), non-singular survival-adjusted compound evaluation (`Theorem 3.2`), two-stage competition uniting `0→1` unowned opportunities with a model-free **Universal Involution Divergence Window** $T'(n_{pc}) = r(n_{pc}) > 0$ (`Theorem 3.3`), commercial spatiotemporal mismatch, violence-as-fuse governance, and **causal-residual absorption uniting residual control with residual claim across Power, Profit, and Reputation** (`Theorem 3.4` & `Corollary 3.4`), consensus scaling $O(N^2)\to O(N)$ and **OSNL V8.1** (36-atom, 77-functional-group acyclic DAG semantics, `Theorem 3.5`), independent time rights against time-slicing corruption (`Theorem 4.3`), multi-level non-anthropomorphic agency (`Theorem 4.4`), and asymmetric decline/endgame dynamics (`Theorem 4.5`).
 
-The entire algebraic, order-theoretic, and DAG backbone is verified in zero-dependency **Lean 4.36.0** (**70** kernel-audited declarations, **57** pure zero-axiom constructive proofs, **0 `sorryAx`**, **0 custom axioms**), explicitly scoped to deductive validity given modeling premises rather than empirical proof of those premises. Across Sections 3–5, the framework is anchored against cross-civilizational historical evidence (~40% Chinese institutional and economic landmarks alongside ~60% global milestones) and formally maps **32 foundational axioms and theorems across 10 core disciplines** onto explicit special cases and boundary completions of `M1–M3` via the Correspondence Principle (Table 3). Seven falsifiable probes, empirical audits (including an honest retirement of static $V/P$ stock-picking across 4,886 Chinese A-share firms), and ten open frontier problems are documented in full.
+The entire algebraic, order-theoretic, and DAG backbone is verified in zero-dependency **Lean 4.36.0** (**80** kernel-audited declarations, **67** pure zero-axiom constructive proofs, **0 `sorryAx`**, **0 custom axioms**), explicitly scoped to deductive validity given modeling premises rather than empirical proof of those premises. Across Sections 3–5, the framework is anchored against cross-civilizational historical evidence (~40% Chinese institutional and economic landmarks alongside ~60% global milestones) and formally maps **35 foundational axioms and theorems across 10 core disciplines** onto explicit special cases and boundary completions of `M1–M3` via the Correspondence Principle (Table 3). Seven falsifiable probes, empirical audits (including an honest retirement of static $V/P$ stock-picking across 4,886 Chinese A-share firms), and ten open frontier problems are documented in full.
 
 ---
 
@@ -145,6 +145,8 @@ A central philosophical question is whether fairness, property protection, and r
 <!-- FIG: fig03_involution_4_3_and_niche.png | Figure 5 (Audit 03): Model-free involution divergence window (quadratic 4/3 special case), track expansion, and Giant Blind-Spot individual niche phase diagram. -->
 
 * **Commercial Ontology, Violence-as-Fuse & Spatiotemporal Mismatch (`Theorem 3.4` `[Empirical Model]`)**: Markets rest on five circulation tiers underpinned by rule-of-law monopoly on legitimate coercion. Crucially, **violence is order's circuit breaker (fuse), never its engine**—incapable of generating net order and bounded by three iron rules (net system ascent, minimal dose, zero private predation) and a four-layer constitutional governance loop. Commercial/financial risk scales directly with the **spatiotemporal mismatch** between value delivery and settlement, bounded by the actor's `Theorem 1.3` survival buffer.
+* **Causal Residual Absorption, Control–Claim Closure & Power–Profit–Reputation Allocation (`Corollary 3.4` `[Conditional Evolutionary Corollary]`, `t3_4_residual_control_claim_separation_moral_hazard`, `t3_4_causal_residual_convex_conversion_positive_surplus`)**: Because path information $Z_R$ is inherently incomplete and `M1` introduces environmental perturbations, every order trajectory carries a non-zero **causal residual** $\varepsilon = \varepsilon^+ - \varepsilon^-$. Routine contracts/SOPs represent crystallized *Order* (`秩`, $Z_R$), whereas **residual control** is action-side *Freedom* (`由`, path re-steering under $\varepsilon$) and **residual claim** is outcome-side *Freedom* (`由`, $\Delta R_{\text{net}}$ ownership). Separating control from liability induces `M3` moral hazard—privatizing positive residual $g>0$ while externalizing negative residual $L>g$ for net systemic loss $g-L<0$ (exemplified by late-Qing bureaucratic *guāndū shāngbàn* enterprises and the 2008 Wall Street CDO crisis). Conversely, bidirectional compensation closure unites residual control with residual claim (exemplified by Shanxi *Rishengchang* draft banks' *shēngǔ* + unlimited liability and China's 1978 Xiaogang *dàbāogān* household responsibility reform); when paired with calibrated priors (`Theorem 2.3`), small-step real exposure (`Theorem 1.2`), `Theorem 1.3` downside truncation $B_{\text{safe}} < R_0 - R_{\min}$ (1602 Dutch VOC limited liability and Lloyd's marine underwriting), and `Theorem 3.2` path-reuse amplification $\kappa \ge 1$, it forms an asymmetric convex converter turning uncertainty into positive net surplus (whereas uncapped negative residuals $L_{\text{uncapped}} \ge R_0 - R_{\min}$ breach $R_{\min}$ into ruin), unifying **Knight (1921)**, **Hart (1995)**, and **Taleb (2012)** on the `[Time]` `1 R` ruler—where **Power** is reliable causal delivery, **Profit** is residual net Zhiyou realization, and **Reputation** is outsourced screening time saved across bounded-bandwidth peers:
+  $$\Delta R_{\text{closed}}(\varepsilon) = \kappa\,\varepsilon^+ - \min\!\bigl(\varepsilon^-,\, B_{\text{safe}}\bigr) - D_{\text{trial}}, \qquad \mathcal{M}_{\text{rep}} = \sum_{i=1}^{N} p_{\text{trust},i}\cdot \Delta t_{\text{screen},i}$$
 
 ### 4.3 Consensus Scaling & OSNL V8.1 Universal Semantics (`Theorem 3.5`)
 Pairwise alignment among $N$ agents incurs $N(N-1)/2$ coordination links, overwhelming bounded individual bandwidth beyond Dunbar's ~150 threshold; shared public protocols compress coordination friction to $O(N)$ (a $(N-1)/2$ reduction: `74.5×` at $N=150$, `50,000×` at $N=10^5$; `t5_consensus_field_quadratic_to_linear`). To eliminate structural ambiguity in human–AI contracts and instructions, **OSNL V8.1** implements five verified engineering invariants (`t4_osnl_v81_*` + live Python DAG parser over the primary constitution):
@@ -170,15 +172,15 @@ Pairwise alignment among $N$ agents incurs $N(N-1)/2$ coordination links, overwh
 
 <!-- FIG: fig06_civilization_five_dimensions.png | Figure 7 (Audit 06): Five civilizational dynamics theorems—consensus scaling, concave floor protection, dynastic lock-in phase transition, intergenerational non-discounting, and order–freedom interior optimum. -->
 
-### 5.2 Formal Correspondence with Ten Foundational Disciplines (32 Core Axioms & Landmark Theorems)
-Following physics' **Correspondence Principle**, *Zhiyou Unified Theory* does not discard specialized experimental sciences (honoring the four non-encroachment redlines in Section 7.2); rather, Table 3 demonstrates how **32 canonical axioms and landmark theorems across 10 foundational disciplines** emerge as exact special cases, boundary limits, or structural projections of `M1–M3` and `Theorems 1.1–4.6`, anchored across ~40% Chinese historical milestones (e.g., Dujiangyan, Qin *Shū tóng wén* standardization, Han Wudi's *Tuī'ēnlìng*, Northern Song *Jiaozi*, Late Qing *Lijin* time-slicing rent-seeking, Ming Chongzhen fiscal lock-in, 1978 Reform & Opening) and ~60% global civilizational cases (e.g., 1688 Glorious Revolution, VOC, 19th-century US railroads, 1992 Newfoundland cod collapse, Soviet Gosplan 24M-commodity overload, 2008 CDO crisis, Western Roman collapse):
+### 5.2 Formal Correspondence with Ten Foundational Disciplines (35 Core Axioms & Landmark Theorems)
+Following physics' **Correspondence Principle**, *Zhiyou Unified Theory* does not discard specialized experimental sciences (honoring the four non-encroachment redlines in Section 7.2); rather, Table 3 demonstrates how **35 canonical axioms and landmark theorems across 10 foundational disciplines** emerge as exact special cases, boundary limits, or structural projections of `M1–M3` and `Theorems 1.1–4.6`, anchored across ~40% Chinese historical milestones (e.g., Dujiangyan, Qin *Shū tóng wén* standardization, Han Wudi's *Tuī'ēnlìng*, Northern Song *Jiaozi*, Shanxi *Rishengchang* *shēngǔ* closure, Late Qing *Lijin* time-slicing rent-seeking, Ming Chongzhen fiscal lock-in, 1978 Xiaogang *dàbāogān* & Reform and Opening) and ~60% global civilizational cases (e.g., 1688 Glorious Revolution, VOC & Lloyd's marine underwriting, 19th-century US railroads, 1992 Newfoundland cod collapse, Soviet Gosplan 24M-commodity overload, 2008 Lehman/CDO control–claim severance, Western Roman collapse):
 
 | Foundational Discipline | Canonical Core Axioms & Landmark Theorems | Exact Zhiyou Correspondence & Structural Completion |
 | :--- | :--- | :--- |
 | **1. Thermodynamics & Info Physics** | 2nd Law, Prigogine dissipative structures, Schrödinger negentropy, Landauer limit ($k_B T\ln 2$), Sagawa–Ueda inequality, Shannon entropy | Physical substrate of `M1` & `Thm 1.1`; `M2/D6` supplies missing agent-directed orientation and living vs. dead order distinction |
 | **2. Evolutionary Biology** | Darwinian selection, Hamilton's kin rule ($rB>C$), Trivers reciprocal altruism, Maynard Smith ESS, multilevel selection | Unified under `Thm 1.3–1.4` as nested-containment mothership preservation and bidirectional compensation attractors |
-| **3. Decision & Ergodicity Economics** | vNM expected utility, Kelly criterion, Peters time- vs. ensemble-average non-ergodicity, Kahneman–Tversky loss aversion | `Thm 1.3` exposes vNM's absorbing-floor blind spot and derives loss aversion & survival priority from finite clock-time ruin |
-| **4. Micro & Macro Economics** | Smith invisible hand, diminishing marginal utility, Becker time allocation, Coase transaction costs, Arrow–Debreu surplus, Pigou externalities, Gordon fishery overshoot, Schumpeter/Kirzner innovation | `M2` reduces identically to Becker (1965) at $d=0$; `Thm 3.1/3.3/4.3` unite total surplus, `0→1` unowned blue oceans, `1→N` model-free involution overshoot, and Pigou–Dalton floor protection |
+| **3. Decision & Ergodicity Economics** | vNM expected utility, Kelly criterion, Peters time- vs. ensemble-average non-ergodicity, Kahneman–Tversky loss aversion, Taleb convex antifragility | `Thm 1.3 + Cor 3.4` expose vNM's absorbing-floor blind spot and derive loss aversion, survival priority, and downside-capped convex gain |
+| **4. Micro, Macro & Contract Economics** | Smith invisible hand, diminishing marginal utility, Becker time allocation, Coase transaction costs, Hart (GHM) incomplete-contract residual rights, Knight uncertainty-profit, Arrow–Debreu surplus, Pigou externalities, Gordon fishery overshoot, Schumpeter/Kirzner innovation | `M2` reduces to Becker (1965) at $d=0$; `Cor 3.4` unites residual control–claim closure, Knightian profit, and screening-time reputation on `1 R`; `Thm 3.1/3.3/4.3` unite surplus, `0→1` blue oceans, `1→N` involution overshoot, and floor protection |
 | **5. Game Theory & Mechanism Design** | Nash equilibrium, Folk Theorem (shadow of the future), Akerlof lemons, Hurwicz incentive compatibility, Arrow impossibility, informational cascades | `M3 + Thm 1.4/2.1/3.3` derive cooperation & incentive compatibility from horizon width and compensation; `Thm 1.5` lexicographic L1/L2 barrier eliminates Condorcet cycles |
 | **6. Psychology & Cognitive Science** | Maslow hierarchy, Self-Determination Theory (SDT), Seligman learned helplessness, Simon bounded rationality, Miller capacity limit, Friston free-energy calibration, Beilock explicit monitoring, flow | `M1` finite bandwidth + `Thm 2.2–2.3` unify autonomy deficit, 4-family somatic emotion telemetry, uncalibrated expansion traps, quadratic overload, and U-shaped EMG cost |
 | **7. Political Philosophy & Law** | Hume's Guillotine, Kant Humanity Formula, Hobbes/Locke social contract, Rawls difference principle, Hayek dispersed knowledge, Weber monopoly on violence, North/Acemoglu institutions, Posner/Kaldor–Hicks compensation, Goodhart's Law | `D1` Agent–Carrier exclusion matches Kant; `M1–M3 → Thm 1.4` + Empathy Extension honors Hume; `Thm 1.5` fixes Kaldor–Hicks's annihilation flaw; `Thm 4.3–4.4` unite Hayek + Pigou + Rawls + time-slicing justice |
@@ -188,7 +190,7 @@ Following physics' **Correspondence Principle**, *Zhiyou Unified Theory* does no
 
 ---
 
-## 6. Formal Verification in Lean 4.36.0 (`70` Audited Declarations) and Honest Epistemic Scope
+## 6. Formal Verification in Lean 4.36.0 (`80` Audited Declarations) and Honest Epistemic Scope
 
 The entire formal core resides in `lean4_formal/` (`lakefile.toml`, version `9.0.0`, Lean `v4.36.0`, **zero external dependencies**—no Mathlib required, reproducible in <30 seconds via `lake clean && lake build`):
 
@@ -196,15 +198,16 @@ The entire formal core resides in `lean4_formal/` (`lakefile.toml`, version `9.0
 | :--- | :---: | :--- |
 | `ZhiyouStrict/OrderedField.lean` | Foundation | Pure ordered-field axiomatization (`fpow`, Bernoulli inequality, order & division lemmas) |
 | `ZhiyouStrict/Axioms.lean` | 5 | `M1–M3` / `Z0–Z4`: agency closure, `[Time]` degree-1 homogeneity, strict & Bernoulli latent decay |
-| `ZhiyouStrict/EvolutionaryCompensation.lean` | **8 (NEW v9.0)** | **Bridges `Axioms.lean` → `RootEuclideanTree.lean`**: Thm 1.3 ergodic ruin & Peters coin-flip witness; Thm 1.4 mothership elimination, **unbounded Bernoulli evolutionary compensation dominance**, & **Hume's Guillotine isolated-powerless boundary witness**; Thm 3.3 model-free involution product rule; Thm 4.3 strict time-slicing loss; D1/D6 agent–carrier disjointness (**8/8 zero-axiom constructive!**) |
+| `ZhiyouStrict/EvolutionaryCompensation.lean` | **10 (NEW v9.0)** | **Bridges `Axioms.lean` → `RootEuclideanTree.lean`**: Thm 1.3 ergodic ruin & Peters coin-flip witness; Thm 1.4 mothership elimination, **unbounded Bernoulli evolutionary compensation dominance**, & **Hume's Guillotine isolated-powerless boundary witness**; Thm 3.3 model-free involution product rule; **Cor 3.4 residual control–claim moral hazard & convex causal-residual conversion (2 thms)**; Thm 4.3 strict time-slicing loss; D1/D6 agent–carrier disjointness (**10/10 zero-axiom constructive!**) |
 | `ZhiyouStrict/RootEuclideanTree.lean` | 8 | `E1–E8`: 9-level containment partial order, Pareto compensation, non-compensable annihilation wall, horizon sign reversal, internal conflict friction, three-price identity, layered target rights |
 | `ZhiyouStrict/T1_DynamicsAndCharacterization.lean` | 9 | Zero-output crash bound, open Landauer ledger, multilinear uniqueness + counterexample, latency bleed, non-singular annuity bridge |
 | `ZhiyouStrict/T2_CognitionAndMotor.lean` | 8 | Cognitive-gap decomposition, uncalibrated expansion counterexample, quadratic overload optimum, dual-regime U-shaped EMG minimum, perspective inversion |
 | `ZhiyouStrict/T3_CommerceAndValuation.lean` | 10 | Overlap inverted-U, 4/3 special-case window, track expansion, giant blind spot, global `W` monotonicity, turnover–margin conservation, Manski bounds, 1:1 channel cannibalization, Ohlson convergence |
 | `ZhiyouStrict/T4_MetaCodeAndOSNL.lean` | 11 | Lexicographic rights transitivity/acyclicity, Archimedean L1/L2 wall, UCV decoding, OSNL V8.1 36-atom orthogonality, valence alarms, M68 consensus lock, 77-group DAG lossless reduction & cycle impossibility |
 | `ZhiyouStrict/T5_CivilizationDynamics.lean` | 8 | $O(N^2)\to O(N)$ consensus scaling, Pigou–Dalton concave floor vs linear polarization counterexample, extractive lock-in phase transition, positive-discounting catastrophe erasure, interior order–freedom optimum |
+| `ZhiyouStrict/T6_CrossDisciplinaryTheorems.lean` | 8 | Cross-disciplinary theorems (**8/8 zero-axiom constructive!**): virtual–real mispricing arbitrage & verification (N1), property-granularity unique interior optimum & commons/anticommons collapse (N4), Braess unpriced shortcut degradation & Pigouvian toll (N6), local defection & multi-level immune suppression of Peto's paradox (N11) |
 | `ZhiyouStrict/Models.lean` | 3 | Constructive `ExactRat` field instance + `dailyHumanSystem` non-vacuous consistency model + exact rational involution & Moutai channel-rent witnesses |
-| **Total (`ZhiyouStrict.lean`)** | **70** | **70/70 verified via `#print axioms`; 57/70 zero-axiom constructive; `sorryAx = 0`; custom axioms = `0`** |
+| **Total (`ZhiyouStrict.lean`)** | **80** | **80/80 verified via `#print axioms`; 67/80 zero-axiom constructive; `sorryAx = 0`; custom axioms = `0`** |
 
 > **Honest Verification Scope Statement**:
 > 1. **What Lean 4 proves**: Given the formalized algebraic/order premises of each theorem, every deductive step is kernel-certified free of arithmetic sign errors, division-by-zero singularities, dimensional mismatches, circular DAG definitions, and logical gaps.
@@ -233,7 +236,7 @@ Ten open research problems are explicitly demarcated: (1) cross-scale `1 R`–`b
 ## Reproducibility
 
 ```bash
-# 1. Run all 7 Python audits, live OSNL V8.1 DAG check, 7 figure checks, and clean Lean 4.36.0 build (70 axioms)
+# 1. Run all 7 Python audits, live OSNL V8.1 DAG check, 7 figure checks, and clean Lean 4.36.0 build (80 axioms)
 python scripts/run_all_v9_checks.py
 
 # 2. Or verify the Lean 4.36.0 formalization library independently
@@ -257,25 +260,28 @@ cd lean4_formal && lake clean && lake build
 11. Goodhart, C. A. E. (1975). Problems of monetary management: The U.K. experience. *Papers in Monetary Economics*, Reserve Bank of Australia.
 12. Gordon, H. S. (1954). The economic theory of a common-property resource: The fishery. *Journal of Political Economy*, 62(2), 124–142.
 13. Hamilton, W. D. (1964). The genetical evolution of social behaviour. *Journal of Theoretical Biology*, 7(1), 1–16.
-14. Hayek, F. A. (1945). The use of knowledge in society. *American Economic Review*, 35(4), 519–530.
-15. Hume, D. (1739). *A Treatise of Human Nature*. John Noon.
-16. Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, 47(2), 263–291.
-17. Kant, I. (1785). *Groundwork of the Metaphysics of Morals*.
-18. Koopmans, T. C. (1960). Stationary ordinal utility and impatience. *Econometrica*, 28(2), 287–309.
-19. Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5(3), 183–191.
-20. North, D. C. (1990). *Institutions, Institutional Change and Economic Performance*. Cambridge University Press.
-21. North, D. C., & Weingast, B. R. (1989). Constitutions and commitment: The evolution of institutions governing public choice in seventeenth-century England. *Journal of Economic History*, 49(4), 803–832.
-22. Olson, M. (1965). *The Logic of Collective Action*. Harvard University Press.
-23. Olson, M. (1982). *The Rise and Decline of Nations*. Yale University Press.
-24. Omohundro, S. M. (2008). The basic AI drives. *Artificial General Intelligence 2008*, IOS Press, 483–492.
-25. Peters, O. (2019). The ergodicity problem in economics. *Nature Physics*, 15(12), 1216–1221.
-26. Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan.
-27. Posner, E. A., & Weyl, E. G. (2018). *Radical Markets: Uprooting Capitalism and Democracy for a Just Society*. Princeton University Press.
-28. Rawls, J. (1971). *A Theory of Justice*. Harvard University Press.
-29. Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78.
-30. Sagawa, T., & Ueda, M. (2010). Generalized Jarzynski equality under nonequilibrium feedback control. *Physical Review Letters*, 104(9), 090602.
-31. Seligman, M. E. P., & Maier, S. F. (1967). Failure to escape traumatic shock. *Journal of Experimental Psychology*, 74(1), 1–9.
-32. Simon, H. A. (1955). A behavioral model of rational choice. *Quarterly Journal of Economics*, 69(1), 99–118.
-33. Tainter, J. A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
-34. Tomasello, M. (1999). *The Cultural Origins of Human Cognition*. Harvard University Press.
-35. Turchin, P. (2003). *Historical Dynamics: Why States Rise and Fall*. Princeton University Press.
+14. Hart, O. (1995). *Firms, Contracts, and Financial Structure*. Oxford University Press.
+15. Hayek, F. A. (1945). The use of knowledge in society. *American Economic Review*, 35(4), 519–530.
+16. Hume, D. (1739). *A Treatise of Human Nature*. John Noon.
+17. Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, 47(2), 263–291.
+18. Kant, I. (1785). *Groundwork of the Metaphysics of Morals*.
+19. Knight, F. H. (1921). *Risk, Uncertainty and Profit*. Houghton Mifflin.
+20. Koopmans, T. C. (1960). Stationary ordinal utility and impatience. *Econometrica*, 28(2), 287–309.
+21. Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5(3), 183–191.
+22. North, D. C. (1990). *Institutions, Institutional Change and Economic Performance*. Cambridge University Press.
+23. North, D. C., & Weingast, B. R. (1989). Constitutions and commitment: The evolution of institutions governing public choice in seventeenth-century England. *Journal of Economic History*, 49(4), 803–832.
+24. Olson, M. (1965). *The Logic of Collective Action*. Harvard University Press.
+25. Olson, M. (1982). *The Rise and Decline of Nations*. Yale University Press.
+26. Omohundro, S. M. (2008). The basic AI drives. *Artificial General Intelligence 2008*, IOS Press, 483–492.
+27. Peters, O. (2019). The ergodicity problem in economics. *Nature Physics*, 15(12), 1216–1221.
+28. Pigou, A. C. (1920). *The Economics of Welfare*. Macmillan.
+29. Posner, E. A., & Weyl, E. G. (2018). *Radical Markets: Uprooting Capitalism and Democracy for a Just Society*. Princeton University Press.
+30. Rawls, J. (1971). *A Theory of Justice*. Harvard University Press.
+31. Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78.
+32. Sagawa, T., & Ueda, M. (2010). Generalized Jarzynski equality under nonequilibrium feedback control. *Physical Review Letters*, 104(9), 090602.
+33. Seligman, M. E. P., & Maier, S. F. (1967). Failure to escape traumatic shock. *Journal of Experimental Psychology*, 74(1), 1–9.
+34. Simon, H. A. (1955). A behavioral model of rational choice. *Quarterly Journal of Economics*, 69(1), 99–118.
+35. Tainter, J. A. (1988). *The Collapse of Complex Societies*. Cambridge University Press.
+36. Taleb, N. N. (2012). *Antifragile: Things That Gain from Disorder*. Random House.
+37. Tomasello, M. (1999). *The Cultural Origins of Human Cognition*. Harvard University Press.
+38. Turchin, P. (2003). *Historical Dynamics: Why States Rise and Fall*. Princeton University Press.

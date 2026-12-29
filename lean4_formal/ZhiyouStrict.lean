@@ -7,6 +7,7 @@ import ZhiyouStrict.T2_CognitionAndMotor
 import ZhiyouStrict.T3_CommerceAndValuation
 import ZhiyouStrict.T4_MetaCodeAndOSNL
 import ZhiyouStrict.T5_CivilizationDynamics
+import ZhiyouStrict.T6_CrossDisciplinaryTheorems
 import ZhiyouStrict.Models
 
 /-!
@@ -19,11 +20,13 @@ covering:
   * **V9.0 Crown Bridge (`EvolutionaryCompensation.lean`)**: Theorem 1.3 Ergodic Ruin &
     Non-Ergodic Coin-Flip Witness, Theorem 1.4 Evolutionary Compensation Dominance &
     Hume's Guillotine Boundary Witness, Theorem 3.3 Universal Involution Divergence,
+    Theorem 3.4 Causal Residual Control-Claim Closure & Convex Surplus Conversion,
     Theorem 4.3 Time-Slicing Exploitation Strict Loss, and D1/D6 Agent-Carrier Exclusion;
   * **Euclidean Tree (`E1–E8`)**, Tier 1–5 Theorems & Red-Team Counterexamples,
+    Tier 6 V9.5 Cross-Disciplinary Theorems (`N1, N4, N6, N11`),
     OSNL V8.1 DAG verification, and constructive `ExactRat` non-vacuousness models.
 
-All 70 core declarations below are explicitly audited via `#print axioms`.
+All 80 core declarations below are explicitly audited via `#print axioms`.
 -/
 
 -- V9.0 Crown Bridge: Three Non-Normative Axioms -> Ergodic Ruin, Evolutionary Compensation & Boundaries
@@ -33,6 +36,8 @@ All 70 core declarations below are explicitly audited via `#print axioms`.
 #print axioms ZhiyouStrict.Evolutionary.t1_4_evolutionary_compensation_dominance
 #print axioms ZhiyouStrict.Evolutionary.t1_4_isolated_powerless_boundary_witness
 #print axioms ZhiyouStrict.Evolutionary.t3_3_universal_involution_divergence_product_rule
+#print axioms ZhiyouStrict.Evolutionary.t3_4_residual_control_claim_separation_moral_hazard
+#print axioms ZhiyouStrict.Evolutionary.t3_4_causal_residual_convex_conversion_positive_surplus
 #print axioms ZhiyouStrict.Evolutionary.t4_3_time_slicing_exploitation_strict_loss
 #print axioms ZhiyouStrict.Evolutionary.d1_agent_carrier_mutual_exclusion_disjoint
 
@@ -108,6 +113,16 @@ All 70 core declarations below are explicitly audited via `#print axioms`.
 #print axioms ZhiyouStrict.T5.t5_positive_discount_erases_future_catastrophe
 #print axioms ZhiyouStrict.T5.t5_intergenerational_absorbing_l1_non_discounting
 #print axioms ZhiyouStrict.T5.t5_order_chaos_tension_interior_optimum
+
+-- Tier 6: V9.5 Cross-Disciplinary Expansion Theorems (N1, N4, N6, N11)
+#print axioms ZhiyouStrict.T6.t6_n1_mispricing_arbitrage_bad_drives_out_good
+#print axioms ZhiyouStrict.T6.t6_n1_verification_compensation_restores_good
+#print axioms ZhiyouStrict.T6.t6_n4_property_granularity_unique_interior_optimum
+#print axioms ZhiyouStrict.T6.t6_n4_commons_and_anticommons_unbounded_collapse
+#print axioms ZhiyouStrict.T6.t6_n6_braess_unpriced_shortcut_strict_degradation
+#print axioms ZhiyouStrict.T6.t6_n6_braess_pigouvian_toll_eliminates_degradation
+#print axioms ZhiyouStrict.T6.t6_n11_local_defection_mothership_bleed
+#print axioms ZhiyouStrict.T6.t6_n11_immune_redundancy_exponential_suppression
 
 -- Constructive Models & Exact Rational Arithmetic Witnesses
 #print axioms ZhiyouStrict.Models.dailyHumanSystem

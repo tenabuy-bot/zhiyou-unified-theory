@@ -7,8 +7,8 @@ Executes:
   2. Live OSNL V8.1 Constitution parser & acyclic DAG audit;
   3. Live Lean 4.36.0 `lake build` on `lean4_formal/` (zero external deps, zero sorry);
   4. Kernel `#print axioms` audit confirming:
-       - >= 70 audited theorem & witness declarations (including all 8 EvolutionaryCompensation,
-         all 8 RootEuclideanTree, and all 8 Tier-5 civilization proofs!)
+       - >= 80 audited theorem & witness declarations (including all 10 EvolutionaryCompensation,
+         all 8 RootEuclideanTree, all 8 Tier-5 civilization, and all 8 Tier-6 cross-disciplinary proofs!)
        - 0 `sorryAx`
        - 0 custom axioms (ONLY standard Lean axioms or NONE)
   5. Writes complete reproducible audit log to `VERIFICATION_REPORT_v9.0.txt`.
@@ -114,7 +114,7 @@ def main():
                         custom_hits.append((ln, ax))
 
     has_sorry_anywhere = "sorryAx" in combined_lean
-    if res_lean.returncode == 0 and len(axiom_lines) >= 70 and not has_sorry_anywhere and not custom_hits:
+    if res_lean.returncode == 0 and len(axiom_lines) >= 80 and not has_sorry_anywhere and not custom_hits:
         passed_checks += 1
         log(f"[PASS] Lean 4.36.0 `lake build` ({dt_lean:.2f}s): {len(axiom_lines)} `#print axioms` declarations verified")
         log(f"       Zero-axiom constructive proofs: {zero_ax_count}/{len(axiom_lines)}; sorryAx = 0; custom axioms = 0")

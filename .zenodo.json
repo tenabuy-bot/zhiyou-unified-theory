@@ -2,8 +2,8 @@
   "title": "Zhiyou Unified Theory (V9.0 Standard Euclidean Edition): From Three Minimal Non-Normative Axioms to Evolutionary Compensation, Bounded Mind, Markets, OSNL Universal Semantics, and Civilizational Dynamics",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-21",
-  "version": "v9.0.0",
+  "publication_date": "2026-12-30",
+  "version": "v9.0.2",
   "language": "eng",
   "license": "cc-by-4.0",
   "access_right": "open",
@@ -22,11 +22,12 @@
     "Time-Allocation Economics",
     "Ergodicity Economics",
     "Evolutionary Compensation",
+    "Causal Residual & Incomplete Contracts",
     "Involution Window",
     "Time-Slicing Exploitation",
     "OSNL Universal Semantics",
     "AI Alignment",
     "Lean 4 Formal Verification"
   ],
-  "description": "Bilingual academic preprint (EN/CN) and zero-dependency Lean 4.36.0 formal verification package for Zhiyou Unified Theory (V9.0 Standard Euclidean Edition; historically also cited as Wei Xiong's Zhiyou Unified Theory, initiated March 15, 2026). Includes 12 non-circular operational definitions (D1-D12), 3 minimal non-normative meta-axioms (M1-M3), Crown Theorem 1.4 (Evolutionary Compensation with explicit Hume's Guillotine boundary witness), 70 kernel-audited Lean 4.36.0 declarations (57 zero-axiom constructive proofs, 0 sorryAx, 0 custom axioms), 7 reproducible Python numerical/DAG audits (including live OSNL V8.1 36-atom / 77-functional-group acyclic graph check), and 7 publication-grade 200 DPI figures."
+  "description": "Bilingual academic preprint (EN/CN) and zero-dependency Lean 4.36.0 formal verification package for Zhiyou Unified Theory (V9.0 Standard Euclidean Edition; historically also cited as Wei Xiong's Zhiyou Unified Theory, initiated March 15, 2026). Includes 12 non-circular operational definitions (D1-D12), 3 minimal non-normative meta-axioms (M1-M3), Crown Theorem 1.4 (Evolutionary Compensation with explicit Hume's Guillotine boundary witness), Corollary 3.4 (Causal Residual Absorption, Residual Control-Claim Closure & Power-Profit-Reputation Allocation), 35 foundational axioms/theorems unified across 10 core disciplines, 80 kernel-audited Lean 4.36.0 declarations (67 zero-axiom constructive proofs, 0 sorryAx, 0 custom axioms), 7 reproducible Python numerical/DAG audits (including live OSNL V8.1 36-atom / 77-functional-group acyclic graph check), and 7 publication-grade 200 DPI figures. Version 9.0.2 updates the Lean 4.36.0 kernel to 80 kernel-audited declarations (67 zero-axiom constructive proofs), adds Causal Residual Absorption / Residual Control-Claim Closure / Power-Profit-Reputation Allocation and 35 core axioms across 10 disciplines, exports revised EN 19 pp / CN 15 pp preprints, and includes the Chinese V9.5 expansion-volume supplement."
 }

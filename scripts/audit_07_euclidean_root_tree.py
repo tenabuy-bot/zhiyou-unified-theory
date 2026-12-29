@@ -172,19 +172,19 @@ def run_audit():
     ax = axes[1, 1]
     labels = ["Root Meta-\nAxioms", "Lean 4\nAudited", "Zero-Axiom\nConstructive", "Python\nAudits", "Publication\nVerdict Figs"]
     v7_data = [41, 21, 0, 0, 0]
-    v9_data = [3, 70, 57, 7, 7]
+    v9_data = [3, 80, 67, 7, 7]
     xm = np.arange(len(labels))
     bw = 0.36
     ax.bar(xm - bw / 2, v7_data, bw, color="#bdbdbd", label="Old Patchwork (v7.0 / Wiki)")
-    ax.bar(xm + bw / 2, v9_data, bw, color="#1f4e79", label="V9.0 Standard Euclidean (3 Axioms -> 70 Proofs)")
+    ax.bar(xm + bw / 2, v9_data, bw, color="#1f4e79", label="V9.0 Standard Euclidean (3 Axioms -> 80 Proofs)")
     for i, (a, b) in enumerate(zip(v7_data, v9_data)):
         ax.text(i - bw / 2, a + 1.2, str(a), ha="center", fontsize=8.4, color="#555555", fontweight="bold")
         ax.text(i + bw / 2, b + 1.2, str(b), ha="center", fontsize=8.8, color="#1f4e79", fontweight="bold")
     ax.set_xticks(xm)
     ax.set_xticklabels(labels, fontsize=8.2)
     ax.set_ylabel("Count (Fewer Axioms, More Proved Theorems!)")
-    ax.set_ylim(0, 82)
-    ax.set_title("(d) V9.0 Euclidean Compression: 41 -> 3 Axioms, 21 -> 70 Proofs", fontsize=9.9, fontweight="bold")
+    ax.set_ylim(0, 92)
+    ax.set_title("(d) V9.0 Euclidean Compression: 41 -> 3 Axioms, 21 -> 80 Proofs", fontsize=9.9, fontweight="bold")
     ax.legend(frameon=True, fontsize=7.9, loc="upper right")
     ax.grid(axis="y", alpha=0.28)
 
