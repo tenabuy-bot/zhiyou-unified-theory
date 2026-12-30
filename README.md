@@ -6,7 +6,6 @@
 [![Lean 4 Verification](https://github.com/tenabuy-bot/zhiyou-unified-theory/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/tenabuy-bot/zhiyou-unified-theory/actions/workflows/lean_ci.yml)
 [![DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.24454854-blue.svg)](https://doi.org/10.5281/zenodo.24454854)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1484--4984-A6CE39.svg)](https://orcid.org/0009-0003-1484-4984)
-[![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0%20Zero--Dep-blue.svg)](lean4_formal/)
 [![Audited Declarations](https://img.shields.io/badge/Audited%20Declarations-80%20(0%20sorry)-brightgreen.svg)](VERIFICATION_REPORT_v9.0.txt)
 [![License: CC BY 4.0 / MIT](https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-lightgrey.svg)](LICENSE)
 

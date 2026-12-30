@@ -1,4 +1,4 @@
-name: Lean 4 Formal Verification (70/70 Axiom Audit)
+name: Lean 4 Formal Verification (80/80 Axiom Audit)
 
 on:
   push:
@@ -50,8 +50,8 @@ jobs:
                   axs = [a.strip() for a in re.search(r"\[([^\]]+)\]", dep).group(1).split(",")]
                   if any(a not in allowed for a in axs):
                       bad.append((name, dep))
-          print(f"CI Audited Declarations: {len(entries)} / 70 (zero-axiom constructive: {zero_ax})")
-          if len(entries) < 70 or bad:
+          print(f"CI Audited Declarations: {len(entries)} / 80 (zero-axiom constructive: {zero_ax})")
+          if len(entries) < 80 or bad:
               print("AUDIT FAILED:", bad)
               sys.exit(1)
           print(f"CI AUDIT PASSED: {len(entries)} declarations verified, {zero_ax} zero-axiom constructive, 0 sorryAx, 0 custom axioms.")
