@@ -72,20 +72,31 @@ def audit_osnl_v81_live(path):
     # 2. Extract 77 Functional Groups (M01..M77) & cross-reference DAG edges
     groups = {}
     edges = {}  # node -> set of referenced Mxx dependencies
+    duplicate_ids = []
+    self_refs = []
     for ln in text.splitlines():
         m = re.match(r"^\|\s*(M\d{2})\s*\|\s*([^|]+)\|\s*([^|]+)\|\s*(.+?)\s*\|$", ln)
         if m:
             mid, name, sig, body = m.group(1), m.group(2).strip(), m.group(3).strip(), m.group(4).strip()
+            if mid in groups:
+                duplicate_ids.append(mid)
             groups[mid] = (name, sig, body)
             refs = set(re.findall(r"\bM\d{2}\b", body))
-            refs.discard(mid)
+            if mid in refs:
+                self_refs.append(mid)
             edges[mid] = refs
+
+    assert not duplicate_ids, f"Duplicate OSNL functional group IDs detected: {duplicate_ids}"
+    assert not self_refs, f"Self-referencing OSNL functional groups detected: {self_refs}"
 
     # Verify exact M01..M77 coverage
     expected_mids = [f"M{i:02d}" for i in range(1, 78)]
     assert len(l0_atoms) == 36, f"Expected 36 L0 atoms, found {len(l0_atoms)}"
     assert set(virtual_only_atoms) == {"Gl", "Cm", "Ch", "Bn", "Rf", "Md"}, f"Unexpected ★虚 set: {virtual_only_atoms}"
     assert sorted(groups.keys()) == expected_mids, f"M01..M77 mismatch: found {len(groups)}"
+
+    unknown_refs = [(u, d) for u, deps in edges.items() for d in deps if d not in groups]
+    assert not unknown_refs, f"Unknown OSNL functional group references detected: {unknown_refs}"
 
     # Kahn's topological sort to prove 100% acyclic DAG (zero circular definitions)
     indeg = {u: 0 for u in groups}
@@ -94,12 +105,11 @@ def audit_osnl_v81_live(path):
     backward_edges = 0
     for u, deps in edges.items():
         for d in deps:
-            if d in groups:
-                indeg[u] += 1
-                rev_adj[d].append(u)
-                total_edges += 1
-                if int(d[1:]) < int(u[1:]):
-                    backward_edges += 1
+            indeg[u] += 1
+            rev_adj[d].append(u)
+            total_edges += 1
+            if int(d[1:]) < int(u[1:]):
+                backward_edges += 1
 
     q = deque([u for u, deg in indeg.items() if deg == 0])
     topo_order = []

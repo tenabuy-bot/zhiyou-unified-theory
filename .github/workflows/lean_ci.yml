@@ -28,7 +28,7 @@ jobs:
           lake clean
           lake build
 
-      - name: Run 70-declaration #print axioms kernel audit
+      - name: Run 80-declaration #print axioms kernel audit
         run: |
           lake env lean ZhiyouStrict.lean | tee axiom_audit_ci.log
           python3 - <<'PY'

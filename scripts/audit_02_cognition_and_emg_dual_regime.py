@@ -8,7 +8,7 @@ Verifies:
        E_cost(Z_skill, Z_online, a) = E_min + c_var * sigma0^2 * exp(-2*Z_skill)
                                       + c_cog * Z_online^2 + c_a * (a - a_opt)^2
      Reproduces BOTH:
-       - Automated precision negative slope (r ~ -0.178, ~3.7% lower cost, matching PhysioNet EMG);
+       - Automated precision negative slope (synthetic illustrative simulation; NOT an audited raw PhysioNet dataset reproduction);
        - Conscious monitoring overload positive slope past Z_c (Fourth-Lock Prediction #1!).
   2. Nonlinear Reachability g(z) = alpha*z - gamma*z^2 - beta optimum z* = alpha/(2*gamma)
      vs v7.0 linear bug (alpha - gamma)*z - beta (unbounded, zero overload turning point).
@@ -35,13 +35,13 @@ def run_audit():
 
     rng = np.random.default_rng(20261203)
 
-    # 1. Dual-Regime Neuromuscular Cost Law & PhysioNet EMG Calibration Check
+    # 1. Dual-Regime Neuromuscular Cost Law (Synthetic Illustrative Simulation — No Raw PhysioNet Data Claimed)
     E_min = 1.00
     c_var = 0.22
     c_cog = 0.045
     c_a = 0.50
 
-    # Regime A: Automated skill precision sweep (Z_online ~ 0) -> NEGATIVE slope (r ~ -0.178, ~3.7% drop)
+    # Regime A: Synthetic automated skill precision sweep (Z_online ~ 0) -> negative slope
     n_samples = 4000
     Z_skill_sim = rng.uniform(0.5, 2.5, size=n_samples)
     noise_emg = rng.normal(0.0, 0.095, size=n_samples)
@@ -51,8 +51,8 @@ def run_audit():
     low_Z_mean = np.mean(E_automated[Z_skill_sim <= np.median(Z_skill_sim)])
     pct_drop = (low_Z_mean - high_Z_mean) / low_Z_mean * 100.0
     assert r_corr < -0.10, f"Skill regime must have negative correlation, got {r_corr}"
-    assert pct_drop > 2.0, f"Expected ~3-4% energy reduction, got {pct_drop:.2f}%"
-    print(f"[PASS] Automated Precision Regime: r = {r_corr:.4f} (<0), High-Z cost drop = {pct_drop:.2f}% (PhysioNet benchmark: r=-0.178, ~3.7%)")
+    assert pct_drop > 2.0, f"Expected >2% synthetic energy reduction, got {pct_drop:.2f}%"
+    print(f"[PASS] Synthetic Automated Precision Regime: r = {r_corr:.4f} (<0), High-Z cost drop = {pct_drop:.2f}% (synthetic model illustration; empirical EMG test pending)")
 
     # Regime B: Coupled total information Z with progressive conscious monitoring load (Lock 1 U-shape!)
     Z_grid = np.linspace(0.25, 4.5, 400)
